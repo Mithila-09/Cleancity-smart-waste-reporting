@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17634a">
+  <title>CleanCity — Role Portal</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/portal.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="logo"><svg viewBox="0 0 32 32" fill="none" stroke-width="2" aria-hidden="true"><path d="M7 21C3 10 13 4 26 5c1 13-4 23-15 19M6 28 23 10M12 21v-7m6 1h6"/></svg>CleanCity<span style="color:#5b913d">.</span></div>
+      <div class="logo-sub">ROLE WORKSPACE</div>
+      <div class="nav-label" id="portal-nav-label">COMMUNITY WORKSPACE</div>
+      <nav class="nav" id="portal-nav" aria-label="Portal navigation"></nav>
+      <div class="sidebar-bottom">
+        <div class="community-card"><strong>A cleaner city starts with us.</strong><p>Spot it. Report it. Follow the cleanup.</p></div>
+        <div class="identity">
+          <div class="avatar" id="portal-avatar">CC</div>
+          <div><strong id="portal-name">Guest</strong><small id="portal-role">Not signed in</small></div>
+        </div>
+      </div>
+    </aside>
+    <main>
+      <header class="topbar">
+        <div class="breadcrumb">Role portal &nbsp; / &nbsp; <strong id="portal-crumb">Sign in</strong></div>
+        <div class="top-actions">
+          <a class="badge" href="/" title="Open the original CleanCity demo">ORIGINAL DEMO ↗</a>
+          <button id="portal-updates" aria-label="View notifications">Updates <span id="portal-update-count"></span></button>
+          <button id="portal-auth-action" class="quiet">Sign in</button>
+        </div>
+      </header>
+      <div id="portal-app"></div>
+    </main>
+  </div>
+
+  <div id="portal-toast" class="toast" role="status" hidden></div>
+
+  <dialog id="portal-modal" class="portal-modal">
+    <div class="dialog-top">
+      <h2 id="portal-modal-title">Details</h2>
+      <button class="quiet" id="portal-modal-close" aria-label="Close dialog">×</button>
+    </div>
+    <div id="portal-modal-body"></div>
+    <div class="action-row" id="portal-modal-actions"></div>
+  </dialog>
+
+  <script src="/assets/portal.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+/* Additive styles for the role portal.
+   Colours, typography and layout tokens come from the original styles.css. */
+
+.portal-modal{max-width:640px;width:calc(100% - 32px);border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:0 20px 60px rgba(23,48,41,.18)}
+.portal-modal::backdrop{background:rgba(23,48,41,.42)}
+.portal-modal .dialog-top{margin-bottom:12px}
+.portal-modal .action-row{justify-content:flex-end;margin-top:22px}
+.badge.pending,.badge.review,.badge.submitted{background:#fdf3df;color:var(--orange)}
+.badge.approved,.badge.resolved,.badge.verified,.badge.active{background:#e2f3e6;color:#17634a}
+.badge.rejected,.badge.cancelled{background:#f8e7e4;color:#a13b2b}
+.badge.awaiting,.badge.progress,.badge.scheduled,.badge.completed{background:#e7eff8;color:var(--navy)}
+
+.tabs{display:flex;gap:8px;margin-bottom:20px;border-bottom:1px solid var(--line);padding-bottom:10px;flex-wrap:wrap}
+.tabs button{border-color:transparent;background:transparent;color:var(--muted)}
+.tabs button.active{background:var(--light);border-color:#b9d6bd;color:var(--green)}
+.role-switch{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+.role-switch button{text-align:left;padding:14px 16px;min-height:74px}
+.role-switch button.active{border-color:var(--green);background:var(--light);color:var(--green)}
+.role-switch small{display:block;font-weight:400;color:var(--muted);margin-top:3px}
+.check-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:8px 0 4px}
+.check-grid label{display:flex;align-items:center;gap:8px;padding:10px 11px;border:1px solid var(--line);border-radius:8px;background:#fbfcfa;font-size:14px;font-weight:500;min-height:44px}
+.check-grid input{accent-color:var(--green);width:16px;height:16px}
+.check-grid label:has(input:checked){border-color:#9dc2a4;background:var(--light)}
+.form-section{padding-top:14px;margin-top:14px;border-top:1px solid var(--line)}
+.form-section h3{margin-bottom:10px}
+.field-hint{display:block;font-size:13px;color:var(--muted);margin-top:4px}
+
+.role-hero{display:grid;grid-template-columns:1.5fr 1fr;gap:24px;align-items:stretch;margin-bottom:22px}
+.role-hero .hero-copy{background:var(--green);color:#fff;border-radius:14px;padding:30px 34px}
+.role-hero .hero-copy h2{color:#fff;margin:10px 0}
+.role-hero .hero-copy p{color:#d9e9df;margin-bottom:18px}
+.role-hero .hero-copy button{background:#fff;color:var(--green);border-color:#fff}
+.role-hero .hero-side{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:center}
+.role-hero .hero-side .big{grid-row:1/4;font-size:46px;font-weight:750;color:var(--green);line-height:1;letter-spacing:-2px}
+.role-hero .hero-side p{margin:0;font-size:13px}
+
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.stack{display:grid;gap:20px}
+.row-between{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.inline-actions{display:flex;gap:8px;flex-wrap:wrap}
+.inline-actions button{min-height:36px;padding:7px 11px;font-size:13px}
+.subtle{font-size:13px;color:var(--muted)}
+.tag-list{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.tag-list span{background:var(--light);color:var(--green);border-radius:20px;padding:4px 10px;font-size:12px;font-weight:600}
+.kv{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;font-size:14px}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.match-card{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:#fbfcfa;display:flex;gap:14px;justify-content:space-between;align-items:flex-start}
+.match-card + .match-card{margin-top:10px}
+.match-card .check-label{margin:0}
+.opportunity{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#fff;display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;margin-bottom:12px}
+.opportunity h3{margin-bottom:4px}
+.opportunity .meta{font-size:13px;color:var(--muted)}
+.opportunity .actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.opportunity .locked{font-size:12px;color:var(--muted);font-style:italic}
+.progress-strip .progress-item{white-space:nowrap;font-size:12px}
+.table-scroll{overflow-x:auto}
+.table-scroll table{width:100%;border-collapse:collapse;font-size:14px}
+.table-scroll th,.table-scroll td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.table-scroll th{font-size:11px;letter-spacing:1px;color:var(--muted);text-transform:uppercase;white-space:nowrap}
+.table-scroll tr:last-child td{border-bottom:0}
+.table-scroll small{display:block;color:var(--muted)}
+.empty-inline{padding:26px;text-align:center;color:var(--muted)}
+.filter-note{font-size:13px;color:var(--muted);margin:10px 0 14px}
+.notice.error{background:#fbecea;border-color:#e9b7ae;color:#8a3225}
+.reason{background:#fdf3df;border-left:3px solid var(--orange);padding:10px 12px;border-radius:0 8px 8px 0;font-size:14px;margin-top:8px}
+.assignment-card{border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:#fff}
+.assignment-card + .assignment-card{margin-top:12px}
+.assignment-card h3{margin-bottom:6px}
+.limit-height{max-height:380px;overflow-y:auto;padding-right:6px}
+
+@media(max-width:1150px){
+  .grid-3{grid-template-columns:1fr 1fr}
+  .check-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:850px){
+  .role-hero,.grid-2,.grid-3{grid-template-columns:1fr}
+  .role-hero .hero-side{grid-template-columns:1fr 1fr}
+  .opportunity{grid-template-columns:1fr}
+  .opportunity .actions{justify-content:flex-start}
+}
+@media(max-width:560px){
+  .check-grid{grid-template-columns:1fr}
+  .kv{grid-template-columns:1fr}
+  .role-hero .hero-copy{padding:24px}
+  .role-hero .hero-side{grid-template-columns:1fr;gap:8px}
+  .role-hero .hero-side .big{grid-row:auto}
+}
